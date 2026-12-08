@@ -1,0 +1,14 @@
+TODO: paste the unlisted Loom or YouTube walkthrough URL here before submitting.
+
+Suggested 3-5 minute outline:
+
+0:00  What it is: a lightweight collaborative editor (Next.js + Tiptap), demo auth, sharing.
+0:20  Sign in as moosa@example.com / demo1234.
+0:40  Create a document, title it, format it (bold, heading, bulleted list), show Saving / Saved, refresh to prove persistence.
+1:40  Import a .md file from the dashboard, open it, edit it.
+2:20  Share the welcome document with ahmed@example.com as "Can edit"; switch accounts from the profile menu.
+3:10  Ahmed sees it under "Shared with me", edits it; switch back to Moosa to show the change.
+3:40  Switch to sarah@example.com: "View only" badge, no toolbar; mention server returns 403 for any write.
+4:10  Deliberate scope cuts: no real-time collaboration, comments, version history, PDF export, or arbitrary-email invites.
+4:30  Key decisions: libSQL/SQLite for zero-setup review and Turso in production, HTML storage with one sanitisation allowlist, permissions enforced in the repository layer, 800 ms autosave debounce, 300 ms debounced search.
+4:50  AI workflow: what AI drafted, the bugs I caught (prop shadowing, search race, extension-only upload validation), and how I verified it (18 tests, typecheck, build, HTTP walkthrough).
